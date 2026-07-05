@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cyber Security Project</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f2f2f2;
+            text-align:center;
+            margin-top:50px;
+        }
+        #loginForm{
+            display:none;
+            background:white;
+            width:300px;
+            margin:auto;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px gray;
+        }
+        input{
+            width:90%;
+            padding:10px;
+            margin:10px;
+        }
+        button{
+            padding:10px 20px;
+            background:blue;
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Adhiparasakthi Engineering College</h2>
+
+<input type="text" id="searchBox" placeholder="Search Here">
+<button onclick="showLogin()">Search</button>
+
+<div id="loginForm">
+    <h3>Student Login</h3>
+
+    <input type="text" placeholder="Username"><br>
+
+    <input type="password" placeholder="Password"><br>
+
+    <button>Login</button>
+</div>
+
+<script>
+function showLogin(){
+    var text=document.getElementById("searchBox").value.toLowerCase();
+
+    if(text=="cybersecurity"){
+        document.getElementById("loginForm").style.display="block";
+    }else{
+        alert("Type cybersecurity");
+    }
+}
+</script>
+
+</body>
+</html>
